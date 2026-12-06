@@ -1,6 +1,6 @@
+![Reze GIF](https://tenor.com/s9s8HdErLy8.gif)
+
+**Hello 👋**
+I'm park and I'm interested in learning :p
+
 i use arch btw
-
-
-![parkourer10](https://github-readme-stats.vercel.app/api?username=parkourer10&show_icons=true&theme=tokyonight&hide=["issues"])
-
-![parkourer10](https://github-readme-stats.vercel.app/api/top-langs?username=parkourer10&show_icons=true&theme=tokyonight&layout=compact)
